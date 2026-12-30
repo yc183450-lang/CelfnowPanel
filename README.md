@@ -4,7 +4,12 @@
   <p>Minecraft 基岩版服务器桌面管理面板 · Windows / Linux</p>
 </div>
 
+<p align="center"><a href="#english">English</a></p>
+
 > [!IMPORTANT]
+> **Java 版适配开发已完成，将在橙风面板 2 推出。**
+> **Java Edition adaptation is complete and will be released with Celfnow Panel 2.**
+>
 > **1.8.2 是最后一个免费版本。2.0.0 起将收费，请前往 [minedream.top](https://minedream.top) 下载。**
 >
 > 当前免费版：[1.8.2 Release](https://github.com/yc183450-lang/CelfnowPanel-Beta/releases/tag/beta_1.8.2)（Windows / Linux 单文件）
@@ -18,7 +23,7 @@ Celfnow Panel 是给 Minecraft 基岩版服务器（BDS）用的桌面管理工�
 | 版本 | 状态 |
 | --- | --- |
 | Minecraft 基岩版 | ✅ 已支持（Windows / Linux x64） |
-| Minecraft Java 版 | 🚧 即将支持 |
+| Minecraft Java 版 | ✅ 适配开发已完成，将在橙风面板 2 推出 |
 
 ## 主要功能
 
@@ -64,7 +69,7 @@ Linux 版是**单文件可执行程序**：不用安装、不需要 root，也�
 
 ## 常见问题
 
-- **支持 Java 版服务器吗？** 目前只支持基岩版，Java 版已在计划中。
+- **支持 Java 版服务器吗？** Java 版适配开发已完成，将在橙风面板 2 推出；当前 1.8.2 版本仍只支持基岩版。
 - **支持哪些操作系统？** Windows 与 Linux x64。
 - **为什么要从面板里启动服务器？** 「在线排行」「入服欢迎」需要读取控制台日志，只有通过面板启动的服务器，面板才读得到。
 
@@ -76,7 +81,7 @@ Linux 版是**单文件可执行程序**：不用安装、不需要 root，也�
 
 ## 已知问题与反馈
 
-目前仅支持基岩版，Java 版即将支持。
+当前 1.8.2 版本仅支持基岩版；Java 版适配开发已完成，将在橙风面板 2 推出。
 
 遇到 bug 或有新功能建议，欢迎到 [Issues](https://github.com/yc183450-lang/CelfnowPanel-Beta/issues) 提交。
 报 bug 请尽量附上：面板版本（「关于」页可看）、服务端版本、复现步骤、截图或控制台报错。
@@ -103,4 +108,102 @@ Linux 版是**单文件可执行程序**：不用安装、不需要 root，也�
 
 ---
 
-<sub>English: Celfnow Panel is a desktop manager for Minecraft Bedrock servers on Windows and Linux. v1.8.2 is the last free release; v2.0.0 will be paid. Download at [minedream.top](https://minedream.top).</sub>
+## English
+
+<a href="#简介">简体中文</a>
+
+Celfnow Panel is a desktop management tool for Minecraft Bedrock Dedicated Servers (BDS): start, manage, back up, and install plugins from one window — no browser required.
+
+> [!IMPORTANT]
+> **Java Edition adaptation is complete and will be released with Celfnow Panel 2.**
+>
+> **1.8.2 is the last free version. Celfnow Panel 2 (v2.0.0) will be paid — see [minedream.top](https://minedream.top).**
+>
+> Current free version: [1.8.2 Release](https://github.com/yc183450-lang/CelfnowPanel-Beta/releases/tag/beta_1.8.2) (Windows / Linux single-file builds).
+
+### Supported Editions
+
+| Edition | Status |
+| --- | --- |
+| Minecraft Bedrock | ✅ Supported (Windows / Linux x64) |
+| Minecraft Java | ✅ Adaptation complete — coming in Celfnow Panel 2 |
+
+### Highlights
+
+- **Quick Start**: guided server setup with Vanilla and LeviLamina support
+- **Multi-server management**: status, player count, uptime, console, and quick commands
+- **Players & community**: allowlist, operators, online stats, join welcome messages, traffic stats
+- **Backups**: full / incremental backups, hot / cold backups, rollback
+- **Map**: read-only top-down view of a world backup with Full / Selection / Spawn / Rectangle ranges
+- **Library**: manage plugins, resource packs, behavior packs, and add-ons in one place
+- **File manager, server settings, log merge, and tunneling** (OpenFrp / Sakura / self-hosted frps)
+- **Interface**: dark and light themes
+
+### Download & Usage
+
+1. Go to [Releases](https://github.com/yc183450-lang/CelfnowPanel-Beta/releases) and download the latest free version for your platform. Run the Windows build directly; for Linux see "Linux Installation" below.
+2. On first launch, click "Add Server" and choose your server folder (`bedrock_server.exe` on Windows, `bedrock_server` on Linux).
+3. To use "Player Ranking" and "Welcome Messages", **start the server from the panel** — these features need the console log.
+
+> [!NOTE]
+> Windows builds are not code-signed. If Windows shows "Windows protected your PC", confirm the file came from this repository and choose "More info → Run anyway".
+
+> [!IMPORTANT]
+> **This repository and its Releases only publish executables and documentation. We do not provide or upload source code or source archives.** The source code stays on the developer's local machine.
+
+#### Linux Installation
+
+The Linux build is a **single-file executable**: no installer, no root, and no system Python / Qt / Node required.
+
+1. Download `CelfnowPanel1.8.2Linux.celfnowpanel`.
+2. Make it executable: `chmod +x CelfnowPanel1.8.2Linux.celfnowpanel`
+3. Run it in a terminal: `./CelfnowPanel1.8.2Linux.celfnowpanel`
+4. On first launch, choose a default storage folder (default `~/CelfnowPanel`). The panel then creates `servers`, `downloads`, `library`, `backups`, and `logs` inside it.
+
+| Requirement | Details |
+| --- | --- |
+| Architecture | x86-64 (amd64) |
+| Desktop | A Linux desktop session (GNOME / KDE / XFCE, …) |
+| glibc | ≥ 2.38 (built and verified on Ubuntu 26.04.1; older distributions untested) |
+| Privileges | A normal user account — **do not run with `sudo`** |
+
+> The panel is a desktop application and cannot start in a headless environment. Double-clicking `.celfnowpanel` files may not work in some file managers; launch it from a terminal.
+
+### FAQ
+
+- **Does it support Java Edition servers?** Java Edition adaptation is complete and will be released with Celfnow Panel 2. Version 1.8.2 currently supports Bedrock Edition only.
+- **Which operating systems are supported?** Windows and Linux x64.
+- **Why do I need to start the server from the panel?** "Player Ranking" and "Welcome Messages" need the console log, which the panel can only read when it started the server.
+
+### Documentation
+
+- [v1.8.2 Release Notes](https://github.com/yc183450-lang/CelfnowPanel-Beta/blob/main/docs/更新报告-v1.8.2.md)
+- [v1.8.2 Changelog](https://github.com/yc183450-lang/CelfnowPanel-Beta/blob/main/docs/更新说明-v1.8.2.md)
+- [Documentation Index](https://github.com/yc183450-lang/CelfnowPanel-Beta/blob/main/docs/README-文档索引.md)
+
+### Known Issues & Feedback
+
+Version 1.8.2 supports Bedrock Edition only. Java Edition adaptation is complete and will be released with Celfnow Panel 2.
+
+Found a bug or have a feature idea? Please open an [Issue](https://github.com/yc183450-lang/CelfnowPanel-Beta/issues).
+For bug reports, include the panel version (shown on the About page), server version, steps to reproduce, screenshots or console errors.
+
+### About Us
+
+Celfnow Panel is developed by Dreamland Studio, led by Chemu (淮南小橘).
+
+### Licensing
+
+Celfnow Panel is **closed-source proprietary software**, not open-source software. See [LICENSE](LICENSE) for the full terms (End User License Agreement).
+
+- **You may**: install it on your own devices and manage your own Minecraft servers
+- **You may not**: redistribute, resell, reverse-engineer, or distribute modified versions
+- **Exception**: Qt / PySide6 components in the software remain licensed under LGPL v3; their rights are not restricted by this agreement
+- For commercial licensing or redistribution permission, contact us through the channels below
+
+### Contact
+
+| Channel | Details |
+| --- | --- |
+| Bilibili | [UID 3546394214271773](https://space.bilibili.com/3546394214271773) |
+| Official QQ group | 1129932511 (the only official group; please join for technical support) |
